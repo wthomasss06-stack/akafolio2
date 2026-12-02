@@ -100,6 +100,8 @@ export const CLOUDINARY_VERSIONS = {
   "/assets/images/projects/livreurtrack-preview.webm": 1790320306,
   "/assets/images/projects/livreurtrack-preview.webp": 1790320307,
   "/assets/images/projects/livreurtrack.webp": 1790320308,
+  "/assets/images/projects/meera-kinks-preview.webp": 1796190244,
+  "/assets/images/projects/meera-kinks-responsive.webp": 1796190245,
   "/assets/images/projects/mk-preview.webm": 1790320311,
   "/assets/images/projects/mk-preview.webp": 1790320312,
   "/assets/images/projects/mk.webp": 1790320313,

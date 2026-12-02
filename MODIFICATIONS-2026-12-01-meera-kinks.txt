@@ -1,0 +1,20 @@
+Portfolio — ajout de Meëra Kinks (01/12/2026, v3)
+=================================================
+Meëra Kinks devient le projet n° 27 (catégorie « en-ligne ») : boutique en ligne, https://www.meerakinks.com
+Problème et solution repris du cahier des charges v2.7 (§1.1 et §1.2), réécrits sans terme technique.
+Fonctions présentées comme faites : commande + WhatsApp, promotions, newsletter, analytique de provenance, jeu avec classement.
+
+MODIFIÉS
+  src/data/portfolioData.js                  entrée id 27 (problème, solution, 8 fonctions, résultat)
+  src/lib/founder-akatech/portfolioData.js   même entrée + rubrique « E-commerce » (PROJECT_RUBRIQUES)
+  README.md                                  ligne 27 du tableau des projets
+NOUVEAUX
+  public/assets/images/projects/meera-kinks-preview.webp      (1581 × 743)  capture ordinateur fournie par Aka
+  public/assets/images/projects/meera-kinks-responsive.webp   (720 × 1600)  capture mobile fournie par Aka
+
+À SAVOIR
+  - Les URL d'images passent par cld() : lance npm run cloudinary:sync pour envoyer les deux captures sur Cloudinary,
+    sans quoi l'image ne s'affiche pas (le visuel Unsplash de secours prend le relais).
+  - Les listes de projets vedettes (RECENT_PROJECT_TITLES dans Appdesktop.jsx et App2mobile.jsx, FC_PROJECT_IDS dans
+    Appmobile.jsx) ne sont PAS modifiées : Meëra Kinks est dans la lib mais pas dans les 4 cartes vedettes de l'accueil.
+  - public/llms.txt (llms-1) n'était pas dans l'archive : non modifié.
